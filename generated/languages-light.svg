@@ -8,8 +8,8 @@
   <text x="388.0" y="73" font-size="11" fill="#59636e" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">40%</text>
   <circle cx="38" cy="91" r="4" fill="#2a78d6"/>
   <text x="50" y="95" font-size="12" fill="#1f2328" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">Python</text>
-  <path d="M150 86 h189.1 a4 4 0 0 1 4 4 v2.0 a4 4 0 0 1 -4 4 h-189.1 z" fill="#2a78d6"/>
-  <text x="351.1" y="95" font-size="11" fill="#59636e" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">34%</text>
+  <path d="M150 86 h189.2 a4 4 0 0 1 4 4 v2.0 a4 4 0 0 1 -4 4 h-189.2 z" fill="#2a78d6"/>
+  <text x="351.2" y="95" font-size="11" fill="#59636e" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">34%</text>
   <circle cx="38" cy="113" r="4" fill="#eda100"/>
   <text x="50" y="117" font-size="12" fill="#1f2328" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">JavaScript</text>
   <path d="M150 108 h75.8 a4 4 0 0 1 4 4 v2.0 a4 4 0 0 1 -4 4 h-75.8 z" fill="#eda100"/>
@@ -17,11 +17,11 @@
   <circle cx="38" cy="135" r="4" fill="#818b98"/>
   <text x="50" y="139" font-size="12" fill="#1f2328" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">C#</text>
   <path d="M150 130 h14.5 a4 4 0 0 1 4 4 v2.0 a4 4 0 0 1 -4 4 h-14.5 z" fill="#818b98"/>
-  <text x="176.5" y="139" font-size="11" fill="#59636e" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">3.3%</text>
+  <text x="176.5" y="139" font-size="11" fill="#59636e" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">3.2%</text>
   <circle cx="38" cy="157" r="4" fill="#4a3aa7"/>
   <text x="50" y="161" font-size="12" fill="#1f2328" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">CSS</text>
   <path d="M150 152 h13.4 a4 4 0 0 1 4 4 v2.0 a4 4 0 0 1 -4 4 h-13.4 z" fill="#4a3aa7"/>
-  <text x="175.4" y="161" font-size="11" fill="#59636e" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">3.1%</text>
+  <text x="175.4" y="161" font-size="11" fill="#59636e" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">3.0%</text>
   <circle cx="38" cy="179" r="4" fill="#eb6834"/>
   <text x="50" y="183" font-size="12" fill="#1f2328" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">HTML</text>
   <path d="M150 174 h8.1 a4 4 0 0 1 4 4 v2.0 a4 4 0 0 1 -4 4 h-8.1 z" fill="#eb6834"/>
